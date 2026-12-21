@@ -2,7 +2,7 @@
 
 Agent Checkpoint records what changed during a coding task and whether the current Git worktree still matches the one used for a passing test. It produces a JSON handoff that a new Codex or Claude Code session can read.
 
-Created by [Kaike Costa](https://github.com/Hangeout).
+Created by [Hangeout (kaike)](https://github.com/Hangeout).
 
 Consider a checkout that already contains a developer's unfinished changes. Capture a checkpoint before the agent starts. The handoff identifies changes since that baseline and lists pre-existing changes that stayed untouched. If the agent edits files after running tests, the handoff marks those results as stale.
 
